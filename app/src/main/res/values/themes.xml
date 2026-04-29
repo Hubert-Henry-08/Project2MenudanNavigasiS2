@@ -1,0 +1,14 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.Project2MenudanNavigasiS2"
+        parent="Theme.MaterialComponents.Light.NoActionBar">
+    </style>
+
+    <style name="Theme.Project2MenudanNavigasiS2"
+        parent="Base.Theme.Project2MenudanNavigasiS2">
+        <item name="colorPrimary">#6AE0E0</item>
+        <item name="colorPrimaryVariant">#388E3C</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+    </style>
+
+</resources>

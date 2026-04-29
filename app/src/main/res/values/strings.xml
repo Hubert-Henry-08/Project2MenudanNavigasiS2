@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">MenuNavigasiApp</string>
+    <string name="navigation_drawer_open">Buka drawer</string>
+    <string name="navigation_drawer_close">Tutup drawer</string>
+
+    <!-- Options Menu -->
+    <string name="menu_date_picker">Date Picker</string>
+    <string name="menu_time_picker">Time Picker</string>
+    <string name="menu_alert_dialog">Alert Dialog</string>
+
+    <!-- Navigation Drawer -->
+    <string name="nav_home">Home</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_settings">Settings</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

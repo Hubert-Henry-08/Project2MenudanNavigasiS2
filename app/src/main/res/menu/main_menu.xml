@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_date_picker"
+        android:title="@string/menu_date_picker"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_time_picker"
+        android:title="@string/menu_time_picker"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_alert_dialog"
+        android:title="@string/menu_alert_dialog"
+        app:showAsAction="never" />
+</menu>
